@@ -67,6 +67,8 @@ Libraries:
 ---
 
 # 📂 Folder Structure
+
+```bash
 Medicare+ (DEMO)/
 │
 ├── index.html
