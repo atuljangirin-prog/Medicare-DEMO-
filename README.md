@@ -160,6 +160,5 @@ MEDICARE+ is designed to showcase:
 * Smooth animation skills
 * Clean healthcare branding
 
-A perfect modern healthcare project for showcasing in a developer portfolio.
 
 Created BY 'ATUL JANGIR'
