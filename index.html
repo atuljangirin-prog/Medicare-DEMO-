@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDICARE+ | Advanced Care For Better Health</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Core Style sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar-header">
+        <div class="nav-container">
+            <a href="#" class="brand-logo" aria-label="MEDICARE+ Home">
+                <span class="logo-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+                <span class="brand-name">MEDICARE<span class="brand-plus">+</span></span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#doctors" class="nav-link">Doctors</a>
+                <a href="#departments" class="nav-link">Departments</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#appointment" class="btn btn-primary nav-appointment-btn">Book Appointment</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu" id="mobile-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-pill">
+                        <span class="badge-icon"><i class="fa-solid fa-star"></i></span>
+                        <span class="badge-text">Your Trusted Healthcare Partner</span>
+                    </div>
+                    <h1 class="hero-title">Your Health Is <br><span class="highlight-text">Our Priority</span></h1>
+                    <p class="hero-subtitle">Modern healthcare solutions integrated with compassionate clinical care. We leverage cutting-edge medical technologies to ensure a healthy path forward for you and your family.</p>
+                    <div class="hero-cta">
+                        <a href="#appointment" class="btn btn-primary">Book Appointment <i class="fa-solid fa-calendar-check"></i></a>
+                        <a href="#about" class="btn btn-secondary">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="hero-trust-metrics">
+                        <div class="metric">
+                            <span class="metric-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                            <span class="metric-text">100% Secure & FDA Certified</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-icon"><i class="fa-solid fa-user-doctor"></i></span>
+                            <span class="metric-text">Top Tier Specialists</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="blob-bg"></div>
+                    <img src="https://plus.unsplash.com/premium_photo-1673953509982-6ce6bfa5bdd6?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Professional Medical Team" class="hero-main-img">
+                    
+                    <!-- Floating Cards -->
+                    <div class="floating-card card-top-left">
+                        <div class="float-icon blue"><i class="fa-solid fa-user-check"></i></div>
+                        <div class="float-info">
+                            <h4>99%</h4>
+                            <p>Positive Recovery Rate</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-bottom-right">
+                        <div class="float-icon cyan"><i class="fa-solid fa-hospital"></i></div>
+                        <div class="float-info">
+                            <h4>24/7 Support</h4>
+                            <p>Emergency Clinical Care</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT SECTION -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="grid-container grid-about">
+                    <div class="about-image-wrapper">
+                        <div class="about-frame">
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=800&auto=format&fit=crop" alt="Modern Clinical Equipment" class="about-img">
+                        </div>
+                        <div class="experience-badge">
+                            <h3>25+</h3>
+                            <p>Years of Clinical Excellence</p>
+                        </div>
+                    </div>
+
+                    <div class="about-content">
+                        <div class="section-indicator">WHO WE ARE</div>
+                        <h2 class="section-title">Committed To Advanced Medicine & Patient Healing</h2>
+                        <p class="section-description">MEDICARE+ provides advanced medical treatment with experienced doctors, modern technology, and patient-focused healthcare services. Our mission is to enhance individual health through comprehensive physical diagnostic evaluations and integrated treatment programs.</p>
+                        
+                        <div class="about-features-list">
+                            <div class="feature-item">
+                                <span class="feature-bullet"><i class="fa-solid fa-circle-check"></i></span>
+                                <div class="feature-text">
+                                    <h4>Modern Diagnostic Labs</h4>
+                                    <p>State-of-the-art pathology and imaging facilities for rapid and accurate results.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-bullet"><i class="fa-solid fa-circle-check"></i></span>
+                                <div class="feature-text">
+                                    <h4>Specialist Medical Teams</h4>
+                                    <p>Board-certified experts collaborating across diverse therapeutic areas.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Statistics Grid -->
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <h3 class="stat-num" data-val="150">0</h3>
+                                <p class="stat-lbl">Expert Doctors</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3 class="stat-num" data-val="15">0</h3>
+                                <p class="stat-lbl">Departments</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3 class="stat-num" data-val="98">0</h3>
+                                <p class="stat-lbl">Happy Patients (k)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICES SECTION -->
+        <section id="services" class="services-section section-padding">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-indicator">OUR SERVICES</span>
+                    <h2 class="section-title text-white">Comprehensive Medical Care</h2>
+                    <p class="section-description mx-auto text-light">We offer complete care across a wide array of specialized clinical disciplines, matching advanced methodologies with deep empathetic values.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                        <h3 class="service-card-title">Emergency Care</h3>
+                        <p class="service-card-desc">Rapid-response unit staffed 24/7 by critical care experts to address acute emergencies without delay.</p>
+                        <a href="#appointment" class="service-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <h3 class="service-card-title">Cardiology</h3>
+                        <p class="service-card-desc">Advanced cardiac diagnostic tools, vascular treatments, and specialized preventive health therapies.</p>
+                        <a href="#appointment" class="service-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3 class="service-card-title">Neurology</h3>
+                        <p class="service-card-desc">Comprehensive brain and cognitive care utilizing precision neural therapies and testing.</p>
+                        <a href="#appointment" class="service-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-tooth"></i></div>
+                        <h3 class="service-card-title">Dental Care</h3>
+                        <p class="service-card-desc">Expert preventive dentistry, restorative procedures, and complete aesthetic clinical oral therapy.</p>
+                        <a href="#appointment" class="service-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-baby"></i></div>
+                        <h3 class="service-card-title">Pediatrics</h3>
+                        <p class="service-card-desc">Nurturing medical supervision, developmental tracking, and vaccination programs for children.</p>
+                        <a href="#appointment" class="service-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-flask-vial"></i></div>
+                        <h3 class="service-card-title">Laboratory</h3>
+                        <p class="service-card-desc">High-precision laboratory screening services designed to deliver fast, clinical-grade analysis.</p>
+                        <a href="#appointment" class="service-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. DOCTORS SECTION -->
+        <section id="doctors" class="doctors-section section-padding">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-indicator">EXPERT DOCTORS</span>
+                    <h2 class="section-title">Meet Our Medical Specialists</h2>
+                    <p class="section-description mx-auto">Get to know our highly qualified clinical faculty dedicated to achieving optimal wellness for you.</p>
+                </div>
+
+                <div class="grid-container grid-doctors">
+                    <!-- Doctor 1 -->
+                    <div class="doctor-card">
+                        <div class="doctor-image-container">
+                            <img src="https://plus.unsplash.com/premium_photo-1738776254709-a8872157f87d?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Dr. Sarah Jenkins">
+                            <div class="doctor-overlay">
+                                <div class="social-links">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                    <a href="#" aria-label="ResearchGate"><i class="fa-solid fa-graduation-cap"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-specialty">Chief Cardiologist</span>
+                            <h3 class="doctor-name">Dr. Sarah Khan</h3>
+                            <p class="doctor-experience"><i class="fa-solid fa-briefcase"></i> 14+ Years Experience</p>
+                        </div>
+                    </div>
+
+                    <!-- Doctor 2 -->
+                    <div class="doctor-card">
+                        <div class="doctor-image-container">
+                            <img src="https://plus.unsplash.com/premium_photo-1739258662666-208c45bb667b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Dr. Michael Vance">
+                            <div class="doctor-overlay">
+                                <div class="social-links">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                    <a href="#" aria-label="ResearchGate"><i class="fa-solid fa-graduation-cap"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-specialty">Neurosurgeon Specialist</span>
+                            <h3 class="doctor-name">Dr. Michael</h3>
+                            <p class="doctor-experience"><i class="fa-solid fa-briefcase"></i> 16+ Years Experience</p>
+                        </div>
+                    </div>
+
+                    <!-- Doctor 3 -->
+                    <div class="doctor-card">
+                        <div class="doctor-image-container">
+                            <img src="https://plus.unsplash.com/premium_photo-1739025983001-ff75f5096e23?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Dr. Amanda Ross">
+                            <div class="doctor-overlay">
+                                <div class="social-links">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                    <a href="#" aria-label="ResearchGate"><i class="fa-solid fa-graduation-cap"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-specialty">Senior Pediatrician</span>
+                            <h3 class="doctor-name">Dr. Amanda Ross</h3>
+                            <p class="doctor-experience"><i class="fa-solid fa-briefcase"></i> 11+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. DEPARTMENTS SECTION -->
+        <section id="departments" class="departments-section section-padding">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-indicator">OUR DEPARTMENTS</span>
+                    <h2 class="section-title text-white">Advanced Medical Departments</h2>
+                    <p class="section-description mx-auto text-light">We operate dedicated centers of excellence equipped to handle simple diagnostic screenings up to high-acuity intensive care protocols.</p>
+                </div>
+
+                <div class="departments-grid">
+                    <!-- Dept 1 -->
+                    <div class="dept-card">
+                        <div class="dept-header">
+                            <div class="dept-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                            <h3 class="dept-name">Cardiology</h3>
+                        </div>
+                        <p class="dept-description">Dedicated department offering specialized preventive heart screenings, surgical support, and chronic heart health management plans.</p>
+                        <ul class="dept-bullets">
+                            <li><i class="fa-solid fa-chevron-right"></i> Heart Rhythm Management</li>
+                            <li><i class="fa-solid fa-chevron-right"></i> Non-Invasive Cardiac Imaging</li>
+                        </ul>
+                    </div>
+                    <!-- Dept 2 -->
+                    <div class="dept-card">
+                        <div class="dept-header">
+                            <div class="dept-icon"><i class="fa-solid fa-bone"></i></div>
+                            <h3 class="dept-name">Orthopedics</h3>
+                        </div>
+                        <p class="dept-description">Specialized therapies designed to treat degenerative joint diseases, traumatic bone breaks, and performance-based sports injuries.</p>
+                        <ul class="dept-bullets">
+                            <li><i class="fa-solid fa-chevron-right"></i> Minimally Invasive Arthroscopy</li>
+                            <li><i class="fa-solid fa-chevron-right"></i> Joint Reconstruction Surgery</li>
+                        </ul>
+                    </div>
+                    <!-- Dept 3 -->
+                    <div class="dept-card">
+                        <div class="dept-header">
+                            <div class="dept-icon"><i class="fa-solid fa-brain"></i></div>
+                            <h3 class="dept-name">Neurology</h3>
+                        </div>
+                        <p class="dept-description">Detailed nervous system diagnostics and treatment protocols focused on degenerative issues and clinical chronic headaches.</p>
+                        <ul class="dept-bullets">
+                            <li><i class="fa-solid fa-chevron-right"></i> Sleep Disorder Management</li>
+                            <li><i class="fa-solid fa-chevron-right"></i> Structural Neuro-Radiology</li>
+                        </ul>
+                    </div>
+                    <!-- Dept 4 -->
+                    <div class="dept-card">
+                        <div class="dept-header">
+                            <div class="dept-icon"><i class="fa-solid fa-x-ray"></i></div>
+                            <h3 class="dept-name">Radiology</h3>
+                        </div>
+                        <p class="dept-description">Equipped with ultra-modern high-field MRI systems, high-speed computerized scans, and state-of-the-art ultrasound machines.</p>
+                        <ul class="dept-bullets">
+                            <li><i class="fa-solid fa-chevron-right"></i> High-Resolution MRI Scans</li>
+                            <li><i class="fa-solid fa-chevron-right"></i> Digital Chest Mammography</li>
+                        </ul>
+                    </div>
+                    <!-- Dept 5 -->
+                    <div class="dept-card">
+                        <div class="dept-header">
+                            <div class="dept-icon"><i class="fa-solid fa-syringe"></i></div>
+                            <h3 class="dept-name">Surgery</h3>
+                        </div>
+                        <p class="dept-description">Advanced operations conducted inside dynamic, sterile theaters optimized for rapid patient recovery and safety.</p>
+                        <ul class="dept-bullets">
+                            <li><i class="fa-solid fa-chevron-right"></i> Laparoscopic General Surgery</li>
+                            <li><i class="fa-solid fa-chevron-right"></i> Plastic & Reconstructive Operative</li>
+                        </ul>
+                    </div>
+                    <!-- Dept 6 -->
+                    <div class="dept-card">
+                        <div class="dept-header">
+                            <div class="dept-icon"><i class="fa-solid fa-bed-pulse"></i></div>
+                            <h3 class="dept-name">ICU</h3>
+                        </div>
+                        <p class="dept-description">24-hour medical team monitoring utilizing critical medical ventilators, digital readouts, and immediate life-support setups.</p>
+                        <ul class="dept-bullets">
+                            <li><i class="fa-solid fa-chevron-right"></i> Multi-parameter Patient Monitoring</li>
+                            <li><i class="fa-solid fa-chevron-right"></i> Round-the-clock Trauma Teams</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. APPOINTMENT SECTION -->
+        <section id="appointment" class="appointment-section section-padding">
+            <div class="container">
+                <div class="appointment-wrapper">
+                    <div class="appointment-info-box">
+                        <div class="section-indicator">SCHEDULING</div>
+                        <h2 class="section-title">Schedule A Professional Clinical Session</h2>
+                        <p class="appointment-desc-text">Select your target medical department, input your current contact credentials, and choose a date. Our administrative division will process your requests within one business hour.</p>
+                        
+                        <div class="appointment-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                                <div class="highlight-details">
+                                    <span>Emergency Direct Call</span>
+                                    <strong>+91 0000000000</strong>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div class="highlight-details">
+                                    <span>Working Hours</span>
+                                    <strong>Mon - Sun: 24/7 Service</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Appointment Booking Form -->
+                    <div class="appointment-form-card">
+                        <form id="appointmentForm" class="appointment-form">
+                            <h3 class="form-card-title">Book Appointment</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="appt-name">Full Name *</label>
+                                    <input type="text" id="appt-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="appt-email">Email Address *</label>
+                                    <input type="email" id="appt-email" placeholder="john@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="appt-phone">Phone Number *</label>
+                                    <input type="tel" id="appt-phone" placeholder="e.g. +91 0000000000" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="appt-dept">Department *</label>
+                                    <select id="appt-dept" required>
+                                        <option value="" disabled selected>Select Department</option>
+                                        <option value="Cardiology">Cardiology</option>
+                                        <option value="Orthopedics">Orthopedics</option>
+                                        <option value="Neurology">Neurology</option>
+                                        <option value="Radiology">Radiology</option>
+                                        <option value="Surgery">Surgery</option>
+                                        <option value="ICU">ICU</option>
+                                    </select>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="appt-date">Preferred Date *</label>
+                                    <input type="date" id="appt-date" required>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="appt-msg">Message or Symptoms (Optional)</label>
+                                    <textarea id="appt-msg" rows="3" placeholder="Describe symptoms or clinical background..."></textarea>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary full-width">Book Appointment <i class="fa-solid fa-calendar-check"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. TESTIMONIALS SECTION -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-indicator">PATIENT FEEDBACK</span>
+                    <h2 class="section-title">What Our Patients Say</h2>
+                    <p class="section-description mx-auto">We measure our clinical successes through the robust health outcomes and smiles of our patients.</p>
+                </div>
+
+                <!-- Swiper Slider -->
+                <div class="swiper testimonials-slider">
+                    <div class="swiper-wrapper">
+                        <!-- Review 1 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-header">
+                                    <img src="https://images.unsplash.com/photo-1740252117027-4275d3f84385?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Sarah Adams">
+                                    <div class="patient-meta">
+                                        <h4>Sara Adams</h4>
+                                        <span>Cardiac Patient</span>
+                                    </div>
+                                </div>
+                                <p class="testimonial-text">"The cardiovascular diagnostics clinic here is exceptional. The clinical staff walked me through every medical parameter of my diagnostic reports, prioritizing my path toward recovery."</p>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 2 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-header">
+                                    <img src="https://images.unsplash.com/photo-1740252117044-2af197eea287?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Marcus Thompson">
+                                    <div class="patient-meta">
+                                        <h4>Raj Agarwal</h4>
+                                        <span>Orthopedic Patient</span>
+                                    </div>
+                                </div>
+                                <p class="testimonial-text">"My knee replacement procedure was incredibly smooth. Thanks to the meticulous surgical and physiotherapy rehabilitation teams, I am back to walking with zero discomfort."</p>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 3 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-header">
+                                    <img src="https://images.unsplash.com/photo-1740252117070-7aa2955b25f8?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Emily Davis">
+                                    <div class="patient-meta">
+                                        <h4>Vijay Das</h4>
+                                        <span>Pediatric Care Parent</span>
+                                    </div>
+                                </div>
+                                <p class="testimonial-text">"The pediatrician team here exhibits remarkable care and compassion. My children actually enjoy their wellness visits, which is a true testament to their clinical empathy and approach."</p>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Controls -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CONTACT SECTION -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="grid-container grid-contact">
+                    <div class="contact-info-wrapper">
+                        <div class="section-indicator">GET IN TOUCH</div>
+                        <h2 class="section-title">Our Contact Coordinates</h2>
+                        <p class="section-description">Connect with our primary reception terminal, submit clinical general inquiries, or find our physical campus map coordinates.</p>
+                        
+                        <div class="contact-cards-stack">
+                            <div class="contact-info-card">
+                                <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div class="card-body">
+                                    <h4>Our Campus Location</h4>
+                                    <p>100 Health Sciences Plaza, Cyber City, NY 10001</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="card-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                                <div class="card-body">
+                                    <h4>Email Communications</h4>
+                                    <p>care@medicareplus.org</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div class="card-body">
+                                    <h4>Consultation Shifts</h4>
+                                    <p>Emergency: 24/7 Service<br>Outpatient: Mon - Sat (8 AM - 8 PM)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Customized Premium Maps -->
+                        <div class="map-placeholder">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30766738.48171446!2d60.96917638629971!3d19.72516357822192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30635ff06b92b791%3A0xd78c4fa1854213a6!2sIndia!5e0!3m2!1sen!2sin!4v1779340843328!5m2!1sen!2sin" 
+                                width="100%" 
+                                height="220" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                aria-label="MEDICARE+ Campus Location Map">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <h3 class="form-title">Send a Quick Message</h3>
+                            <div class="form-group">
+                                <label for="contact-name">Full Name *</label>
+                                <input type="text" id="contact-name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email Address *</label>
+                                <input type="email" id="contact-email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-msg">Your Message *</label>
+                                <textarea id="contact-msg" rows="5" placeholder="Type your inquiry details here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Feedback Dialog Modal -->
+    <div class="dialog-modal-overlay" id="success-modal">
+        <div class="dialog-modal-card">
+            <div class="dialog-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3 class="dialog-title">Submission Successful</h3>
+            <p class="dialog-text" id="modal-msg">Your message parameter has been processed correctly. Our healthcare support team will reach out shortly.</p>
+            <button class="btn btn-primary" id="modal-close-btn">Close Window</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer-layout">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col-about">
+                    <a href="#" class="brand-logo footer-logo" aria-label="MEDICARE+ Home">
+                        <span class="logo-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+                        <span class="brand-name">MEDICARE<span class="brand-plus">+</span></span>
+                    </a>
+                    <p class="footer-desc">Advanced Care For Better Health. Delivering next-generation medical services with compassion and absolute precision across multiple clinical campuses.</p>
+                    <div class="footer-social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4 class="footer-title">Quick Navigation</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#home">Home Base</a></li>
+                        <li><a href="#about">About Hospital</a></li>
+                        <li><a href="#services">Clinical Services</a></li>
+                        <li><a href="#doctors">Specialist Doctors</a></li>
+                        <li><a href="#departments">Departments</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4 class="footer-title">Core Services</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#services">Emergency Trauma Unit</a></li>
+                        <li><a href="#services">Cardiology Diagnosis</a></li>
+                        <li><a href="#services">Neurology Research</a></li>
+                        <li><a href="#services">Dental Therapeutics</a></li>
+                        <li><a href="#services">Intensive ICU Care</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-hours">
+                    <h4 class="footer-title">Emergency Contact</h4>
+                    <p class="emergency-tel"><i class="fa-solid fa-phone-flip"></i> +91 0000000000</p>
+                    <p class="footer-hours-info">Emergency systems run around the clock, 24 hours daily. Consultation visits require scheduling.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MEDICARE+. All clinical privileges and rights reserved globally.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP Smooth Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Swiper.js Slider Script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Core Application Script -->
+    <script src="script.js"></script>
+</body>
+</html>
