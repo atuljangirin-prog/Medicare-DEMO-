@@ -75,9 +75,6 @@ Medicare+ (DEMO)/
 │
 └── README.md
 ```
-
-No installation required.
-
 ---
 
 # 🎯 Main Highlights
@@ -159,6 +156,7 @@ MEDICARE+ is designed to showcase:
 * Responsive web design
 * Smooth animation skills
 * Clean healthcare branding
+
 
 
 Created BY 'ATUL JANGIR'
